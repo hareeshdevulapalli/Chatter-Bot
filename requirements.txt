@@ -1,0 +1,7 @@
+Django==6.0.6
+ChatterBot==1.2.14
+chatterbot-corpus==1.3.3
+# click and pyyaml are used by ChatterBot/spaCy at runtime but are not always
+# pulled in automatically, so they are pinned here explicitly.
+click==8.4.2
+PyYAML==6.0.3
